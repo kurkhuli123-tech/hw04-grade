@@ -21,3 +21,7 @@ Score : 100 Grade : A
 | 51 | D | D |
 | 91 | A | A |
 | 100 | A | A |
+
+passed
+A
+A
